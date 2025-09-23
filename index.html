@@ -1,17 +1,52 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>AK Infosystems — Your Complete Technology Partner</title><meta name="description" content="Web services, digital marketing, IT infrastructure support, and computer hardware sales."/>
-<link rel="stylesheet" href="/assets/style.css"/><link rel="icon" href="/assets/favicon.ico"/>
-<meta property="og:title" content="AK Infosystems — Your Complete Technology Partner"/><meta property="og:description" content="Web services, digital marketing, IT infrastructure support, and computer hardware sales."/>
-<meta property="og:image" content="https://www.akinfosystems.org/assets/og-image.png"/>
-</head><body><header><div class="nav"><div class="logo">AK Infosystems</div>
-<nav><ul><li><a href="/index.html">Home</a></li><li><a href="/services.html">Services</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul></nav></div></header>
-<section class="hero"><div class="container"><h1>Your Complete Technology Partner</h1>
-<p>AK Infosystems empowers businesses with reliable and modern IT solutions — from web services and digital marketing to infrastructure support and hardware.</p>
-<a class="btn" href="/contact.html">Get in touch</a></div></section>
-<section><div class="container"><h2>Our Core Services</h2><div class="grid cols-3">
-<div class="card"><h3>Web Services</h3><p>Custom websites, web apps, and portals tailored to your business.</p></div>
-<div class="card"><h3>Digital Marketing</h3><p>SEO, paid ads, and campaigns that drive leads and growth.</p></div>
-<div class="card"><h3>IT Infrastructure</h3><p>Networking, cloud, and on-premises solutions with SLA-backed support.</p></div>
-</div></div></section>
-<footer><p>© <span id="year"></span> AK Infosystems — Since Aug 2024 • 32A Headlands, Kettering, NN15 7HP, UK • +44 7831 389 221 • anilkumar@akinfosystems.org</p></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AK Infosystems — Your Complete Technology Partner</title>
+<link rel="stylesheet" href="assets/style.css"/><link rel="icon" href="assets/favicon.ico"/>
+</head>
+<body>
+<header><div class="nav"><img src="assets/logo.png" alt="AK Infosystems Logo"/>
+<nav><ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
+
+<section id="home" class="hero">
+  <h1>Your Complete Technology Partner</h1>
+  <p>We deliver modern IT solutions — from web services and digital marketing to infrastructure and hardware — helping businesses thrive in the digital era.</p>
+  <a class="btn" href="#contact">Talk to an Expert</a>
+  <a class="btn alt" href="#services">Our Services</a>
+</section>
+
+<section id="services"><div class="container">
+  <h2>Our Services</h2>
+  <div class="grid cols-4">
+    <div class="card"><h3>Web Development</h3><p>Responsive, secure websites and apps that power your business.</p></div>
+    <div class="card"><h3>Digital Marketing</h3><p>SEO, social, and campaigns that drive measurable growth.</p></div>
+    <div class="card"><h3>IT Infrastructure</h3><p>Cloud, networking, and support with SLA-backed reliability.</p></div>
+    <div class="card"><h3>Hardware Sales</h3><p>Computers, laptops, and peripherals sourced with care.</p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="container">
+  <h2>About Us</h2>
+  <p><strong>Established:</strong> Aug 2024</p>
+  <p><strong>Address:</strong> 32A Headlands, Kettering, NN15 7HP, United Kingdom</p>
+  <p>AK Infosystems Ltd empowers businesses with reliable and modern IT solutions. Our mission is to combine deep technical expertise with a customer‑first approach, ensuring that our clients remain competitive in the digital era.</p>
+</div></section>
+
+<section id="contact"><div class="container">
+  <h2>Contact Us</h2>
+  <p>Email: <a href="mailto:anilkumar@akinfosystems.org">anilkumar@akinfosystems.org</a><br/>
+  Phone: <a href="tel:+447831389221">+44 7831 389 221</a></p>
+  <form name="contact" method="POST" data-netlify="true">
+    <input type="hidden" name="form-name" value="contact"/>
+    <input name="name" placeholder="Your name" required/>
+    <input type="email" name="email" placeholder="Your email" required/>
+    <textarea name="message" placeholder="Your message"></textarea>
+    <button class="btn" type="submit">Send Message</button>
+  </form>
+  <div style="margin-top:20px"><iframe src="https://maps.google.com/maps?q=32A%20Headlands,%20Kettering%20NN15%207HP&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0"></iframe></div>
+</div></section>
+
+<footer><img src="assets/logo.png" alt="AK Infosystems Logo" style="height:30px"><p>© <span id="year"></span> AK Infosystems Ltd — All rights reserved.</p></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
